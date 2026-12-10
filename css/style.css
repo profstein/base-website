@@ -1,5 +1,7 @@
 /* 
 NOTE: A very minimal normalize set of styles is added. You can delete this if you are normalizing in another way.
+
+CSS has also been added for the skip link. Skip links are a good accessibility feature. 
 */
 
 /* ================================
@@ -53,7 +55,26 @@ video {
 
 /* 
 
+/* ==============================================================================
+    Skip link for keyboard accessibility 
+    The default styling hides this with transform and then shows it when it gets keyboard focus. 
+    You can change the colors padding etc. as you like.
+    ============================================================================= */
 
+.skip-link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translateY(-100%);
+    z-index: 1000;
+    padding: 0.5rem 1rem;
+    background-color: Canvas;
+    color: LinkText;
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
 
 /* ==============================================================================
     Add your CSS here 
